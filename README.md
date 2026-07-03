@@ -9,7 +9,13 @@
 </p>
 
 <p align="center">
-  🚀 <b>SyncWear bridges iPhones with Wear OS smartwatches</b> — notifications, calls, image transfer, and contact sync in one seamless app.  
+  <a href="https://play.google.com/store/apps/details?id=com.hoshine.syncwear">
+    <img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="60"/>
+  </a>
+</p>
+
+<p align="center">
+  🚀 <b>SyncWear bridges iPhones with Wear OS smartwatches</b> — notifications, calls, image transfer, and contact sync in one seamless app. Trusted by <b>50+ users!</b>
 </p>
 
 ---
@@ -42,19 +48,20 @@ Wear OS watches cannot pair with iPhones natively — leaving users without core
 
 ---
 
+## 📥 Download & Try It
+
+📱 **SyncWear is officially live on the Google Play Store!** Join our growing community of users who are unlocking the full potential of their smartwatches.
+
+🔗 [**Download SyncWear on Google Play**](https://play.google.com/store/apps/details?id=com.hoshine.syncwear)
+
+---
+
 ## 👥 Community
 
 This repo serves as the **hub for SyncWear users and contributors**.  
 - 🗨️ Share feedback & feature requests in [Issues](../../issues)  
 - 🐛 Report bugs and help improve stability  
 - 💡 Discuss wearable + cross-platform innovations  
-
----
-
-## 🚀 Coming Soon
-
-📱 SyncWear will be available on the **Google Play Store** soon.  
-Stay tuned for updates and early release builds right here on GitHub!  
 
 <p align="center">
   ⭐ <b>Star this repo</b> to support development and follow progress!  
